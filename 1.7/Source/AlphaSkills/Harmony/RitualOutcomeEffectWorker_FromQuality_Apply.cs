@@ -1,14 +1,14 @@
 ﻿using HarmonyLib;
+using RimWorld;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
-using Verse.AI;
 using Verse;
-
-using RimWorld;
+using Verse.AI;
 
 namespace AlphaSkills
 {
@@ -18,12 +18,12 @@ namespace AlphaSkills
         [HarmonyTargetMethods]
         public static IEnumerable<MethodBase> TargetMethods()
         {
-            var targetMethod = AccessTools.DeclaredMethod(typeof(RitualOutcomeEffectWorker_FromQuality), "Apply");
+            var targetMethod = AccessTools.DeclaredMethod(typeof(RitualOutcomeEffectWorker_FromQuality), "Apply",new Type[] { typeof(float) , typeof(Dictionary<Pawn, int>) , typeof(LordJob_Ritual) });
             yield return targetMethod;
             foreach (var subclass in typeof(RitualOutcomeEffectWorker_FromQuality).AllSubclasses())
             {
-                var method = AccessTools.DeclaredMethod(subclass, "Apply");
-                if (method != null)
+                var method = AccessTools.DeclaredMethod(subclass, "Apply",new Type[] { typeof(float), typeof(Dictionary<Pawn, int>), typeof(LordJob_Ritual) });
+                if (method != null) 
                 {
                     yield return method;
                 }
