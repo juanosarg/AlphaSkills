@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|e:\\steam\\steamapps\\common\\rimworld\\mods\\alphaskills\\1.6\\source\\alphaskills\\hediffcomps\\hediffcomp_traumaticpassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|solutionrelative:hediffcomps\\hediffcomp_traumaticpassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|e:\\steam\\steamapps\\common\\rimworld\\mods\\alphaskills\\1.6\\source\\alphaskills\\defof\\internaldefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|solutionrelative:defof\\internaldefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|e:\\steam\\steamapps\\common\\rimworld\\mods\\alphaskills\\1.6\\source\\alphaskills\\hediffcomps\\properties\\hediffcompproperties_traumaticpassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|solutionrelative:hediffcomps\\properties\\hediffcompproperties_traumaticpassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\hediffcomps\\hediffcomp_duncepassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD68AF-7C72-48CE-A84F-20A02AC10D3D}|AlphaSkills.csproj|solutionrelative:hediffcomps\\hediffcomp_duncepassion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InternalDefOf.cs",
+              "DocumentMoniker": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\DefOf\\InternalDefOf.cs",
+              "RelativeDocumentMoniker": "DefOf\\InternalDefOf.cs",
+              "ToolTip": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\DefOf\\InternalDefOf.cs",
+              "RelativeToolTip": "DefOf\\InternalDefOf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T06:18:14.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HediffComp_TraumaticPassion.cs",
+              "DocumentMoniker": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\HediffComp_TraumaticPassion.cs",
+              "RelativeDocumentMoniker": "HediffComps\\HediffComp_TraumaticPassion.cs",
+              "ToolTip": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\HediffComp_TraumaticPassion.cs",
+              "RelativeToolTip": "HediffComps\\HediffComp_TraumaticPassion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T06:17:50.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HediffCompProperties_TraumaticPassion.cs",
+              "DocumentMoniker": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\Properties\\HediffCompProperties_TraumaticPassion.cs",
+              "RelativeDocumentMoniker": "HediffComps\\Properties\\HediffCompProperties_TraumaticPassion.cs",
+              "ToolTip": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\Properties\\HediffCompProperties_TraumaticPassion.cs",
+              "RelativeToolTip": "HediffComps\\Properties\\HediffCompProperties_TraumaticPassion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T06:17:28.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HediffComp_DuncePassion.cs",
+              "DocumentMoniker": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\HediffComp_DuncePassion.cs",
+              "RelativeDocumentMoniker": "HediffComps\\HediffComp_DuncePassion.cs",
+              "ToolTip": "E:\\Steam\\steamapps\\common\\RimWorld\\Mods\\AlphaSkills\\1.6\\Source\\AlphaSkills\\HediffComps\\HediffComp_DuncePassion.cs",
+              "RelativeToolTip": "HediffComps\\HediffComp_DuncePassion.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:24:18.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

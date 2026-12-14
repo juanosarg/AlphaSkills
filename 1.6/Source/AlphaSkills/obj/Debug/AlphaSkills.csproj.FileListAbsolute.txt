@@ -1,0 +1,4 @@
+E:\Steam\steamapps\common\RimWorld\Mods\AlphaSkills\1.6\Source\AlphaSkills\obj\Debug\AlphaSkills.csproj.AssemblyReference.cache
+E:\Steam\steamapps\common\RimWorld\Mods\AlphaSkills\1.6\Source\AlphaSkills\obj\Debug\AlphaSkills.csproj.CoreCompileInputs.cache
+E:\Steam\steamapps\common\RimWorld\Mods\AlphaSkills\1.6\Assemblies\AlphaSkills.dll
+E:\Steam\steamapps\common\RimWorld\Mods\AlphaSkills\1.6\Source\AlphaSkills\obj\Debug\AlphaSkills.dll
